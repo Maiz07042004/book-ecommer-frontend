@@ -1,0 +1,163 @@
+export interface Book {
+  id: string;
+  title: string;
+  author: string;
+  price: number;
+  originalPrice?: number;
+  cover: string;
+  category: string;
+  rating: number;
+  reviews: number;
+  description: string;
+  pages: number;
+  publisher: string;
+  publishDate: string;
+  language: string;
+  isbn: string;
+}
+
+export const categories = [
+  "Tất cả",
+  "Văn học",
+  "Kinh tế",
+  "Tâm lý",
+  "Kỹ năng sống",
+  "Thiếu nhi",
+  "Khoa học",
+  "Lịch sử",
+];
+
+export const books: Book[] = [
+  {
+    id: "1",
+    title: "Đắc Nhân Tâm",
+    author: "Dale Carnegie",
+    price: 86000,
+    originalPrice: 108000,
+    cover: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400&h=600&fit=crop",
+    category: "Kỹ năng sống",
+    rating: 4.8,
+    reviews: 2453,
+    description: "Đắc nhân tâm của Dale Carnegie là quyển sách nổi tiếng nhất, bán chạy nhất và có tầm ảnh hưởng nhất của mọi thời đại. Tác phẩm đã được chuyển ngữ sang hầu hết các thứ tiếng trên thế giới và có mặt ở hàng trăm quốc gia.",
+    pages: 320,
+    publisher: "NXB Tổng hợp TP.HCM",
+    publishDate: "2021",
+    language: "Tiếng Việt",
+    isbn: "978-604-9512-34-5",
+  },
+  {
+    id: "2",
+    title: "Nhà Giả Kim",
+    author: "Paulo Coelho",
+    price: 79000,
+    originalPrice: 99000,
+    cover: "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400&h=600&fit=crop",
+    category: "Văn học",
+    rating: 4.9,
+    reviews: 3120,
+    description: "Nhà giả kim là cuốn sách được đọc nhiều nhất sau Kinh Thánh. Câu chuyện về chàng chăn cừu Santiago và hành trình theo đuổi giấc mơ đến Kim Tự Tháp Ai Cập.",
+    pages: 228,
+    publisher: "NXB Văn học",
+    publishDate: "2020",
+    language: "Tiếng Việt",
+    isbn: "978-604-0123-45-6",
+  },
+  {
+    id: "3",
+    title: "Tư Duy Nhanh Và Chậm",
+    author: "Daniel Kahneman",
+    price: 199000,
+    cover: "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400&h=600&fit=crop",
+    category: "Tâm lý",
+    rating: 4.7,
+    reviews: 892,
+    description: "Tác phẩm kinh điển về tâm lý học hành vi, giải thích hai hệ thống tư duy chi phối cách chúng ta suy nghĩ và đưa ra quyết định.",
+    pages: 624,
+    publisher: "NXB Thế giới",
+    publishDate: "2022",
+    language: "Tiếng Việt",
+    isbn: "978-604-7891-23-4",
+  },
+  {
+    id: "4",
+    title: "Sapiens: Lược Sử Loài Người",
+    author: "Yuval Noah Harari",
+    price: 209000,
+    originalPrice: 259000,
+    cover: "https://images.unsplash.com/photo-1589998059171-988d887df646?w=400&h=600&fit=crop",
+    category: "Lịch sử",
+    rating: 4.9,
+    reviews: 1567,
+    description: "Sapiens dẫn dắt chúng ta vào cuộc hành trình phi thường xuyên suốt hàng triệu năm lịch sử của loài người.",
+    pages: 554,
+    publisher: "NXB Tri thức",
+    publishDate: "2021",
+    language: "Tiếng Việt",
+    isbn: "978-604-5678-90-1",
+  },
+  {
+    id: "5",
+    title: "Atomic Habits",
+    author: "James Clear",
+    price: 149000,
+    cover: "https://images.unsplash.com/photo-1476275466078-4007374efbbe?w=400&h=600&fit=crop",
+    category: "Kỹ năng sống",
+    rating: 4.8,
+    reviews: 2890,
+    description: "Phương pháp xây dựng thói quen tốt và từ bỏ thói quen xấu một cách dễ dàng với những thay đổi nhỏ mỗi ngày.",
+    pages: 368,
+    publisher: "NXB Lao động",
+    publishDate: "2023",
+    language: "Tiếng Việt",
+    isbn: "978-604-2345-67-8",
+  },
+  {
+    id: "6",
+    title: "Cha Giàu Cha Nghèo",
+    author: "Robert Kiyosaki",
+    price: 110000,
+    originalPrice: 138000,
+    cover: "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=400&h=600&fit=crop",
+    category: "Kinh tế",
+    rating: 4.6,
+    reviews: 1823,
+    description: "Cuốn sách về tài chính cá nhân bán chạy nhất mọi thời đại, dạy bạn cách để tiền làm việc cho bạn.",
+    pages: 336,
+    publisher: "NXB Trẻ",
+    publishDate: "2020",
+    language: "Tiếng Việt",
+    isbn: "978-604-3456-78-9",
+  },
+  {
+    id: "7",
+    title: "Hoàng Tử Bé",
+    author: "Antoine de Saint-Exupéry",
+    price: 55000,
+    cover: "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=400&h=600&fit=crop",
+    category: "Thiếu nhi",
+    rating: 4.9,
+    reviews: 4521,
+    description: "Câu chuyện cổ tích dành cho người lớn, về một hoàng tử bé từ hành tinh khác đến Trái Đất.",
+    pages: 96,
+    publisher: "NXB Kim Đồng",
+    publishDate: "2019",
+    language: "Tiếng Việt",
+    isbn: "978-604-6789-01-2",
+  },
+  {
+    id: "8",
+    title: "Cosmos",
+    author: "Carl Sagan",
+    price: 185000,
+    cover: "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=400&h=600&fit=crop",
+    category: "Khoa học",
+    rating: 4.8,
+    reviews: 672,
+    description: "Hành trình khám phá vũ trụ bao la với những bí ẩn về nguồn gốc sự sống và vị trí của chúng ta trong vũ trụ.",
+    pages: 448,
+    publisher: "NXB Khoa học",
+    publishDate: "2022",
+    language: "Tiếng Việt",
+    isbn: "978-604-7890-12-3",
+  },
+];
